@@ -1,1 +1,1 @@
-Welcome to the WisCore wiki!
+Welcome to the Wisproduct wiki!
