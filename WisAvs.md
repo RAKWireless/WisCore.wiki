@@ -18,7 +18,7 @@ The original WisCore SDK on a wiscore board project required manual download and
 Open terminal, and type the following:<br>
 
     cd Desktop
-    git clone https://github.com/sevencheng798/wiscore.git
+    git clone https://github.com/RAKWireless/WisCore-SDK.git
 
 
 #### Step 2: to set compile environment 
