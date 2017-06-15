@@ -47,21 +47,22 @@ copy the firmware to windows - [To download the latest firmware](https://github.
 
 ### Application Introduction
 
-#### Step 5:get app
+#### Step 5: Get app
 
 1. Android:[wiscore](https://www.pgyer.com/wiscore)
 2. Ios: ios app store
 
-#### Step 6：sign in alexa voice sever 
+#### Step 6: sign in alexa voice sever 
 
-The function is sign in Amazon’s Alexa Voice Service .you can sign in Ap mode or station mode 
-+ Ap Mode :the module as a router ,plug in net-cable and connect “WisCore”, led quick flash
-+ Station Mode:the module as station ,connect to another router through app, led always on
+The function is to sign in Amazon’s Alexa Service .And there are two modes to sign in:
 
-##### Ap Mode
-1. Power on, wait some times, then you will see the led quick flash and search wireless id “WisCore_mac address”, this is ap mode.
++ Ap Mode: the WisCore Board as a router ,you must plug net-cable in "WAN" port, and then connect your phone to WisCore WiFi SSID
++ Station Mode: the WisCore Board as client, you should connect it to a router
 
-2. Plug in the network line in the module “wan” port, and connect to the wireless “WisCore_mac address”
+##### Ap Mode To Sign In Alexa
+1. Power on, wait some times, then you will see the led quick flash and search wireless SSID “WisCore_mac address”, this is ap mode.
+
+2. Plug the net-cable in the module "WAN" port, and connect it to the wireless SSID “WisCore_mac address”
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/app/wiscore_app0.png)
 
@@ -82,7 +83,7 @@ The function is sign in Amazon’s Alexa Voice Service .you can sign in Ap mode 
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/app/wiscore_app18.png)
 
-##### Station Mode
+##### Station Mode To Sign In Alexa
 
 1. Power on, wait some times, then you will see the led quick flash and search wireless id “WisCore_mac address”, this is ap mode.
 
@@ -99,7 +100,7 @@ The function is sign in Amazon’s Alexa Voice Service .you can sign in Ap mode 
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/app/wiscore_app20.png)
 
-5. click “LET’S GO!”, it will skip main page ,then you can log in Alexa ,it’s the same to “Ap Mode”
+5. click “LET’S GO!”, it will skip main page, this is setup through APP, if you want to through other methods please [Setup-Wireless](https://github.com/RAKWireless/WisCore/wiki/Setup-Wireless), then you can log in Alexa ,it’s the same to “Ap Mode”
    click “Amazon Alexa”, then input your amazon account and password, if you have signed in last time ,it’s will remember you account ,you should click “Continue” to log in.
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/app/wiscore_app21.png)
@@ -114,5 +115,5 @@ The function is sign in Amazon’s Alexa Voice Service .you can sign in Ap mode 
 + Button2:on Audio Sub Board , press it to enter mute mode
 
 
-#### Step 8:Resource
+#### Step 8: Resource
 * [RAK WisCore Guide.pdf](https://github.com/RAKWireless/wiscore/blob/master/Doc/RAK_WisCore_Guide.pdf)
