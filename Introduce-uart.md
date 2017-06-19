@@ -56,7 +56,9 @@ Finally, you can use Uart1
 ```
 
 kernel modules--->
+
 	Other modules--->
+
 		<*>kmod-serial-8250---
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/uart2_menuconfig_en.png)
