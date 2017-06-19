@@ -3,7 +3,9 @@
 ## There are 3 uarts, Uart0, Uart1, Uart2:
 
 Uart0:TX0,RX0
+
 Uart1: TXD1,RXD1
+
 Uart2: is also pwm2,pwm3
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/inf_reg_pic10.png)
@@ -11,6 +13,7 @@ Uart2: is also pwm2,pwm3
 ### Uart0: 
 
 Enabled by default, it's Debug Port, the Baudrate is 57600
+
 You can use it through setting jumpers in [Introduction](https://github.com/RAKWireless/WisCore/Introduction.md), or use it directly
 
 
@@ -37,6 +40,8 @@ Then save file and re-compile the SDK
 ```
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/uart1_dev_en.png)
+
+Finally, you can use Uart1
 
 
 
@@ -77,3 +82,5 @@ Then save file and re-compile the SDK
 ```
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/uart1_dts_en.png)
+
+Finally, you can use Uart2
