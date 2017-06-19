@@ -10,14 +10,14 @@ Uart2: is also pwm2,pwm3
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/inf_reg_pic10.png)
 
-### Uart0: 
+### Uart0 Information: 
 
 Enabled by default, it's Debug Port, the Baudrate is 57600
 
 You can use it through setting jumpers in [Introduction](https://github.com/RAKWireless/WisCore/Introduction.md), or use it directly
 
 
-### Uart1:
+### Uart1 Information:
 
 1. Enable ".dts"
 
@@ -45,7 +45,7 @@ Finally, you can use Uart1
 
 
 
-#### Uart2:
+#### Uart2 Information:
 
 1. Configure
 
