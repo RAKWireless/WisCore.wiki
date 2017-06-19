@@ -48,6 +48,8 @@ such as change baudrate to 9600
 
 ### Uart Introduction
 
+Here Used Uart1
+
 **Baudrate:** 9600  19200   38400   57600 115200  230400
 
 #### Uart Protocol

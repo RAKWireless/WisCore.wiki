@@ -1,1 +1,79 @@
-#Enable Uart
+# Enable Uart
+
+## There are 3 uarts, Uart0, Uart1, Uart2:
+
+Uart0:TX0,RX0
+Uart1: TXD1,RXD1
+Uart2: is also pwm2,pwm3
+
+![](https://github.com/RAKWireless/wiscore/raw/master/img/inf_reg_pic10.png)
+
+### Uart0: 
+
+Enabled by default, it's Debug Port, the Baudrate is 57600
+You can use it through setting jumpers in [Introduction](https://github.com/RAKWireless/WisCore/Introduction.md), or use it directly
+
+
+### Uart1:
+
+1. Enable ".dts"
+
+Edit .dts
+
+```
+	vi WisCore-SDK/wiswrt/15.05-rak-rc2/target/linux/ramips/dts/MT7628.dts
+```
+
+add uart1 status
+
+![](https://github.com/RAKWireless/wiscore/raw/master/img/uart1_dts_en.png)
+
+Then save file and re-compile the SDK
+
+2. Enter the system and you will see the device "ttyS1" of Uart1
+
+```
+	ls /dev/
+```
+
+![](https://github.com/RAKWireless/wiscore/raw/master/img/uart1_dev_en.png)
+
+
+
+#### Uart2:
+
+1. Configure
+
+```
+	cd WisCore-SDK/wiswrt/15.05-rak-rc2
+
+	make menuconfig
+```
+
+	kernel modules--->
+		Other modules--->
+			<*>kmod-serial-8250---
+
+![](https://github.com/RAKWireless/wiscore/raw/master/img/uart2_menuconfig_en.png)
+
+
+2. Enable ".dts"
+
+```
+	vi wiswrt/15.05-rak-rc2/target/linux/ramips/dts/MT7628.dts
+```
+
+add uart2 status
+
+![](https://github.com/RAKWireless/wiscore/raw/master/img/uart2_dts_en.png)
+
+Then save file and re-compile the SDK
+
+
+3. Enter the system and you will see the device "ttyS2" of Uart2
+
+```
+	ls /dev
+```
+
+![](https://github.com/RAKWireless/wiscore/raw/master/img/uart1_dts_en.png)
