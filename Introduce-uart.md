@@ -81,6 +81,6 @@ Then save file and re-compile the SDK
 	ls /dev
 ```
 
-![](https://github.com/RAKWireless/wiscore/raw/master/img/uart1_dts_en.png)
+![](https://github.com/RAKWireless/wiscore/raw/master/img/uart2_dev_en.png)
 
 Finally, you can use Uart2
