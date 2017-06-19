@@ -2,7 +2,7 @@
 
 ## There are 3 uarts, Uart0, Uart1, Uart2:
 
-Uart0:TX0,RX0
+Uart0: TX0,RX0
 
 Uart1: TXD1,RXD1
 
