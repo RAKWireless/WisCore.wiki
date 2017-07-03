@@ -1,6 +1,8 @@
 # Enable Uart
 
-## There are 3 uarts, Uart0, Uart1, Uart2:
+## Introduction
+
+There are 3 uarts, Uart0, Uart1, Uart2, and Uart0 & Uart1 is enabled by default, the steps below is how to enable Uart1 & Uart2, so if you want to enable them, follow next steps.
 
 Uart0: TX0,RX0 
 
@@ -31,9 +33,14 @@ add uart1 status
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/uart1_dts_en.png)
 
-Then save file and re-compile the SDK
+Then save file and re-compile the SDK(in "WisCore-SDK" directory):
 
-2. Enter the system and you will see the device "ttyS1" of Uart1
+        ./build/envsetup.sh wisAvs hgw
+        make
+
+2. Burn firmware, [how to burn firmware](https://github.com/RAKWireless/WisCore/wiki/Burn-firmawre-to MT762x-Board.md)
+
+3. Enter the system and you will see the device "ttyS1" of Uart1
 
 ```
 	ls /dev/
@@ -72,10 +79,14 @@ add uart2 status
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/uart2_dts_en.png)
 
-Then save file and re-compile the SDK
+Then save file and re-compile the SDK(in "WisCore-SDK" directory):
 
+        ./build/envsetup.sh wisAvs hgw
+        make
 
-3. Enter the system and you will see the device "ttyS2" of Uart2
+3. Burn firmware, [how to burn firmware](https://github.com/RAKWireless/WisCore/wiki/Burn-firmawre-to MT762x-Board.md)
+
+4. Enter the system and you will see the device "ttyS2" of Uart2
 
 ```
 	ls /dev
