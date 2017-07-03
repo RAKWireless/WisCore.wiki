@@ -2,7 +2,7 @@
 
 ## There are 3 uarts, Uart0, Uart1, Uart2:
 
-Uart0: TX0,RX0
+Uart0: TX0,RX0 
 
 Uart1: TXD1,RXD1
 
@@ -24,7 +24,7 @@ You can use it through setting jumpers in [Introduction](https://github.com/RAKW
 Edit .dts
 
 ```
-	vi WisCore-SDK/wiswrt/15.05-rak-rc2/target/linux/ramips/dts/MT7628.dts
+	vi WisCore-SDK/products/wisAvs/target/linux/ramips/dts/MT7628.dts
 ```
 
 add uart1 status
@@ -65,7 +65,7 @@ Finally, you can use Uart1
 2. Enable ".dts"
 
 ```
-	vi wiswrt/15.05-rak-rc2/target/linux/ramips/dts/MT7628.dts
+	vi WisCore-SDK/products/wisAvs/target/linux/ramips/dts/MT7628.dts
 ```
 
 add uart2 status
