@@ -38,7 +38,7 @@ Then save file and re-compile the SDK(in "WisCore-SDK" directory):
         ./build/envsetup.sh wisAvs hgw
         make
 
-2. After compiled, you can get the firmware in "WisCOre-SDK/out/target/bin/", then burn firmware, [How to burn firmware](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)
+2. After compiled, you can get the firmware in "WisCore-SDK/out/target/bin/", then burn firmware, [How to burn firmware](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)
 
 3. Enter the system and you will see the device "ttyS1" of Uart1
 
@@ -84,7 +84,7 @@ Then save file and re-compile the SDK(in "WisCore-SDK" directory):
         ./build/envsetup.sh wisAvs hgw
         make
 
-3. After compiled, you can get the firmware in "WisCOre-SDK/out/target/bin/", then burn firmware, [How to burn firmware](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)
+3. After compiled, you can get the firmware in "WisCore-SDK/out/target/bin/", then burn firmware, [How to burn firmware](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)
 
 4. Enter the system and you will see the device "ttyS2" of Uart2
 
