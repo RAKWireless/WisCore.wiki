@@ -2,11 +2,12 @@
 
 Here you can use C & python for program in wiscore, and control Arduino through Uart2 
 
-**Note: uart0 used as debug,  uart1 we have used as tunnel which transfer data between uart1 and tcp**
+**Note: uart0 used as debug,  uart1 has been used as tunnel which transfer data between uart1 and tcp**
 
-## Step 1 install Arduino IDE
+## Step 1 Install Arduino IDE
 
 ### 1.1 Get IDE - [download arduino IDE](https://www.arduino.cc/en/Main/Software), then install it  
+
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/arduino_ide.png)
 
@@ -21,10 +22,11 @@ Here you can use C & python for program in wiscore, and control Arduino through 
 
 
 
-## Step 2 control arduino through uart2
+## Step 2 Control Arduino Through Uart2
 
+By default Uart2 is disabled, you need enable it to control arduino
 
-### 2.1 You need enable Uart2 - [How to enable Uart2](https://github.com/RAKWireless/wiscore/wiki/Introduce-uart)
+### 2.1 Enable Uart2 - [How to enable Uart2](https://github.com/RAKWireless/wiscore/wiki/Introduce-uart)
 
 ### 2.2 Power on with usb, and you will find the COM in "Device Manager"
 
@@ -34,7 +36,7 @@ Here you can use C & python for program in wiscore, and control Arduino through 
 
 **table:**
 
-| Arduino | WisCore Uart2 | WisCore Print |
+| Arduino | WisCore Uart2 | Silkprint |
 | :------: | :----: | :-----------: |
 | RX | UART_TXD2 | PWM2 |
 | TX | UART_RXD2 | PWM3 |
@@ -46,6 +48,74 @@ Here you can use C & python for program in wiscore, and control Arduino through 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/control_arduino.png)
 
 
-## Step 3 Software for arduino and wiscore
+## Step 3 Applications
 
-###
+Here I will control LED(D13) of arduino through wiscore with python.
+
+### Software through serial between Arduino and Wiscore
+
+In this way, you should program both in Arduino & wiscore.
+
+#### Software for Arduino
+
+**Note: Here are Serial&Serial1, Serial is "USB COM", Serial1 is "Uart"**
+
+	void setup() {
+		// put your setup code here, to run once:
+		
+		Serial1.begin(115200); //init Uart 
+
+		pinMode(13,OUTPUT); //init D13
+	}
+
+
+	void loop() {
+		//put your main code here, to run repeatedly:
+
+		int c = Serial1.read(); //read uart data
+
+		if(c != -1){
+			switch(c){
+				case '0':
+					digitalWrite(13,0); //set D13 low level
+					break;
+
+				case '1':
+					digitalWrite(13,1); //set D13 high level
+					break;
+			}
+		}
+	}
+
+
+#### Software for wiscore
+
+vi Arduino_led_serial_test.py 
+
+
+	import serial
+	import time
+
+	s = None;
+
+	def setup():
+		global s;
+		s = serial.Serial("/dev/ttyS2",115200);
+
+	def loop():
+		s.write("1");
+		time.sleep(1);
+		s.write("0");
+		time.sleep(1);
+
+	setup();
+
+	while True:
+		loop();
+
+
+Then save the file & execute
+
+	python Arduino_led_serial_test.py	
+
+Finally you will find the LED in Arduino blinks
