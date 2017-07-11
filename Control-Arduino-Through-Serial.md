@@ -6,12 +6,12 @@ Here you can use C & python for program in wiscore, and control Arduino through 
 
 ## Step 1 install Arduino IDE
 
-1. Get IDE - [download arduino IDE](https://www.arduino.cc/en/Main/Software), then install it  
+### 1.1 Get IDE - [download arduino IDE](https://www.arduino.cc/en/Main/Software), then install it  
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/arduino_ide.png)
 
 
-2. Open the arduino IDE and choose "Tools":
+### 1.2 Open the arduino IDE and choose "Tools":
 
 	Board:"Arduino Leonardo ETH"
 
@@ -24,13 +24,13 @@ Here you can use C & python for program in wiscore, and control Arduino through 
 ## Step 2 control arduino through uart2
 
 
-1. You need enable Uart2 - [How to enable Uart2](https://github.com/RAKWireless/wiscore/wiki/Introduce-uart)
+### 2.1 You need enable Uart2 - [How to enable Uart2](https://github.com/RAKWireless/wiscore/wiki/Introduce-uart)
 
-2. Power on with usb, and you will find the COM in "Device Manager"
+### 2.2 Power on with usb, and you will find the COM in "Device Manager"
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/arduino_com.png)
 
-3. Connect arduino and wiscore
+### 2.3 Connect arduino and wiscore
 
 **table:**
 
