@@ -8,7 +8,7 @@ Uart0: TX0,RX0
 
 Uart1: TXD1,RXD1
 
-Uart2: is also pwm2,pwm3
+Uart2: pwm2(TXD2),pwm3(RXD2)
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/inf_reg_pic10.png)
 

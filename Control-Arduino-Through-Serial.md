@@ -2,11 +2,7 @@
 
 Here you can use C & python for program in wiscore, and control Arduino through Uart2 
 
-For uart0 & uart1 have been used
-
-uart0 used as debug
-
-uart1 we have used as tunnel which transfer data between uart1 and tcp
+**Note: uart0 used as debug,  uart1 we have used as tunnel which transfer data between uart1 and tcp**
 
 ## Step 1 install Arduino IDE
 
@@ -14,7 +10,8 @@ uart1 we have used as tunnel which transfer data between uart1 and tcp
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/arduino_ide.png)
 
-3. Open the arduino IDE and choose "Tools":
+
+2. Open the arduino IDE and choose "Tools":
 
 	Board:"Arduino Leonardo ETH"
 
@@ -26,6 +23,7 @@ uart1 we have used as tunnel which transfer data between uart1 and tcp
 
 ## Step 2 control arduino through uart2
 
+
 1. You need enable Uart2 - [How to enable Uart2](https://github.com/RAKWireless/wiscore/wiki/Introduce-uart)
 
 2. Power on with usb, and you will find the COM in "Device Manager"
@@ -34,11 +32,16 @@ uart1 we have used as tunnel which transfer data between uart1 and tcp
 
 3. Connect arduino and wiscore
 
+**table:**
+
 | Arduino | WisCore Uart2 | WisCore Print |
 | :------: | :----: | :-----------: |
 | RX | UART_TXD2 | PWM2 |
 | TX | UART_RXD2 | PWM3 |
 | GND | \ | GND |
+
+
+**picture:**
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/control_arduino.png)
 
