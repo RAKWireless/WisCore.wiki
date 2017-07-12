@@ -4,33 +4,18 @@ Here you can use C & python for program in wiscore, and control Arduino through 
 
 **Note: uart0 used as debug,  uart1 has been used as tunnel which transfer data between uart1 and tcp**
 
-## Step 1 Install Arduino IDE
 
-### 1.1 Get IDE - [download arduino IDE](https://www.arduino.cc/en/Main/Software), then install it  
-
-
-![](https://github.com/RAKWireless/wiscore/raw/master/img/arduino_ide.png)
-
-
-### 1.2 Open the arduino IDE and choose "Tools":
-
-	Board:"Arduino Leonardo ETH"
-
-	Port:"COMn (Arduino Leonardo ETH)"
-
-
-
-## Step 2 Control Arduino Through Uart2
+## Step 1 Control Arduino Through Uart2
 
 By default Uart2 is disabled, you need enable it to control arduino
 
-### 2.1 Enable Uart2 - [How to enable Uart2](https://github.com/RAKWireless/wiscore/wiki/Introduce-uart)
+### 1.1 Enable Uart2 - [How to enable Uart2](https://github.com/RAKWireless/wiscore/wiki/Introduce-uart)
 
-### 2.2 Power on with usb, and you will find the COM in "Device Manager"
+### 1.2 Power on with usb, and you will find the COM in "Device Manager"
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/arduino_com.png)
 
-### 2.3 Connect arduino and wiscore
+### 1.3 Connect arduino and wiscore
 
 **table:**
 
@@ -44,6 +29,21 @@ By default Uart2 is disabled, you need enable it to control arduino
 **picture:**
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/control_arduino.png)
+
+
+## Step 2 Install Arduino IDE
+
+### 2.1 Get IDE - [download arduino IDE](https://www.arduino.cc/en/Main/Software), then install it  
+
+
+![](https://github.com/RAKWireless/wiscore/raw/master/img/arduino_ide.png)
+
+
+### 2.2 Open the arduino IDE and choose "Tools":
+
+	Board:"Arduino Leonardo ETH"
+
+	Port:"COMn (Arduino Leonardo ETH)"
 
 
 ## Step 3 Applications
