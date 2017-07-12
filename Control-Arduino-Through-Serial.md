@@ -88,6 +88,11 @@ In this way, you should program both in Arduino & wiscore.
 	}
 
 
+then Compile & Upload
+
+![](https://github.com/RAKWireless/wiscore/raw/master/img/arduino_main.png)
+
+
 #### Software for wiscore
 
 vi Arduino_led_serial_test.py 
