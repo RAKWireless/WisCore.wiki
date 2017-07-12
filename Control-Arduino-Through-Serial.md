@@ -18,8 +18,6 @@ Here you can use C & python for program in wiscore, and control Arduino through 
 
 	Port:"COMn (Arduino Leonardo ETH)"
 
-	Programmer:"Arduino as ISP"
-
 
 
 ## Step 2 Control Arduino Through Uart2
