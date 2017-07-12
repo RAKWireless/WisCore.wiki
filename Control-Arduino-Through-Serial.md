@@ -92,6 +92,10 @@ then Compile & Upload
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/arduino_main.png)
 
 
+In the Arduino IDE, there are some examples for you to reference
+
+"File" ---> "Examples" --->
+
 #### Software for wiscore
 
 vi Arduino_led_serial_test.py 
