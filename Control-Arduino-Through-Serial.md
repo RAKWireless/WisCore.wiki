@@ -39,6 +39,8 @@ By default Uart2 is disabled, you need enable it to control arduino - [How to en
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/arduino_com.png)
 
 
+If not, [pls install drivers](https://www.arduino.cc/en/Guide/DriverInstallation)
+
 ### 2.4 Open the arduino IDE and choose "Tools":
 
 	Board:"Arduino Leonardo ETH"
