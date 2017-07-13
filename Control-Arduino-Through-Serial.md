@@ -20,7 +20,7 @@ By default Uart2 is disabled, you need enable it to control arduino - [How to en
 
 ### 2.2 Connect arduino and wiscore
 
-**table:**
+**Connect Table:**
 
 | Arduino | WisCore Uart2 | Silkprint |
 | :------: | :----: | :-----------: |
@@ -29,7 +29,7 @@ By default Uart2 is disabled, you need enable it to control arduino - [How to en
 | GND | \ | GND |
 
 
-**picture:**
+**Connect Picture:**
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/control_arduino.png)
 
