@@ -95,6 +95,3 @@ The function is to sign in Amazon’s Alexa Service .So you need configure WisCo
 + Button1: on Mother Board , press it about 5 seconds, it will reset the factory
 + Button2:on Audio Sub Board , press it to enter mute mode
 
-
-#### Step 8: Resource
-* [RAK WisCore Guide.pdf](https://github.com/RAKWireless/wiscore/blob/master/Doc/RAK_WisCore_Guide.pdf)
