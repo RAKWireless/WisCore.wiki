@@ -93,5 +93,5 @@ The function is to sign in Amazon’s Alexa Service .So you need configure WisCo
 #### Step 7: button introduction
 
 + Button1: on Mother Board , press it about 5 seconds, it will recover from "ap" mode to "sta" mode
-+ Button2:on Audio Sub Board , press it to enter mute mode
++ Button2:on Audio Sub Board , press it to mute
 
