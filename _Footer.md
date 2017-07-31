@@ -3,6 +3,7 @@
 </div>
 
 
-                                      Copyright @ Shenzhen Rakwireless Technology Co., Ltd
+                  Copyright @ Shenzhen Rakwireless Technology Co., Ltd
 
-									                                         ETDX1602021500
+									                                         
+                                                        ETDX1602021500
