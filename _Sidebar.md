@@ -1,15 +1,22 @@
 + [Home](./Home)
-+ [WisAvs](./WisAvs) - Amazon Alexa
+
+	+ [WisAvs](./WisAvs) - Amazon Alexa
+
+	- [Burn Firmware](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)
+	- [Serial&Remote Console](https://github.com/RAKWireless/wiscore/wiki/Access-serial-console)
+	- [Setup Wireless](https://github.com/RAKWireless/wiscore/wiki/Setup-Wireless)
+	- [Control Gpio](https://github.com/RAKWireless/wiscore/wiki/Control-Gpio)
+	- [Enable Uart](https://github.com/RAKWireless/WisCore/wiki/Introduce-uart)
+	- [Transfer Data Between Serial And Tcp](https://github.com/RAKWireless/wiscore/wiki/Transfer-Data-Between-Serial-And-Tcp)
+	- [Control Arduino Through Serial](https://github.com/RAKWireless/wiscore/wiki/Control-Arduino-Through-Serial)
+
 + [WisAp](./WisAp) - Router/AP
+
+	- [Burn Firmware](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)
+	- [Serial&Remote Console](https://github.com/RAKWireless/wiscore/wiki/Access-serial-console)
+	- [Setup Wireless](https://github.com/RAKWireless/wiscore/wiki/Setup-Wireless)
+	- [Control Gpio](https://github.com/RAKWireless/wiscore/wiki/Control-Gpio)
+	- [Enable Uart](https://github.com/RAKWireless/WisCore/wiki/Introduce-uart)
+	- [Control Arduino Through Serial](https://github.com/RAKWireless/wiscore/wiki/Control-Arduino-Through-Serial)
+
 + [WisGw](./WisHgw) - IoT Gateway
-
-	* Programming guide
-
-		- [How to burn firmware to WisCore board](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)
-		- [How to access serial console to WisCoreBoard](https://github.com/RAKWireless/wiscore/wiki/Access-serial-console)
-		- [How to Setup Wireless](https://github.com/RAKWireless/wiscore/wiki/Setup-Wireless)
-		- [How to control gpio](https://github.com/RAKWireless/wiscore/wiki/Control-Gpio)
-		- [How to enable uart](https://github.com/RAKWireless/WisCore/wiki/Introduce-uart)
-		- [How to transfer data between serial and tcp](https://github.com/RAKWireless/wiscore/wiki/Transfer-Data-Between-Serial-And-Tcp)
-		- [How to control arduino through serial](https://github.com/RAKWireless/wiscore/wiki/Control-Arduino-Through-Serial)
-
