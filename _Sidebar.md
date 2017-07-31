@@ -1,6 +1,6 @@
 # Sidebar Files
 
-+ [Introduction](https://github.com/RAKWireless/WisCore/Introduction.md)
++ [Introduction](https://github.com/RAKWireless/WisCore/blob/master/Introduction.md)
 
 	- [Hardware](https://github.com/RAKWireless/WisCore/Introduction.md#hardware)
 	- [Software](../../Introduction.md#software) 
