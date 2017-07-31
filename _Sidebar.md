@@ -1,4 +1,4 @@
-# Sidebar Files
+# Pages
 
 + [Introduction](Introduction.md)
 
