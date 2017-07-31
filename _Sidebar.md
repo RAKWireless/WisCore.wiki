@@ -1,5 +1,4 @@
-# Sidebar
-
++ [Home](./Home)
 + [WisAvs](./WisAvs) - Amazon Alexa
 + [WisAp](./WisAp) - Router/AP
 + [WisGw](./WisHgw) - IoT Gateway
