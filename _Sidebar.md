@@ -1,4 +1,4 @@
-# Pages
+# Directory
 
 + [Introduction](Introduction.md)
 
