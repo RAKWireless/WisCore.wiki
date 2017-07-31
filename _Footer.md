@@ -2,7 +2,3 @@
 <img src="https://github.com/RAKWireless/WisCore/blob/master/img/rak_wiscore_wiki_footer.png?raw=true" width="80%" height="80%">
 </div>
 
-
-        Copyright @ Shenzhen Rakwireless Technology Co., Ltd
-		                                         
-                                              ETDX1602021500
