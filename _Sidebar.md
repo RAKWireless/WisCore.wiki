@@ -2,8 +2,8 @@
 
 + [Introduction](https://github.com/RAKWireless/WisCore/blob/master/Introduction.md)
 
-	- [Hardware](https://github.com/RAKWireless/WisCore/Introduction.md#hardware)
-	- [Software](../../Introduction.md#software) 
+	- [Hardware](https://github.com/RAKWireless/WisCore/blob/master/Introduction.md#hardware)
+	- [Software](https://github.com/RAKWireless/WisCore/blob/master/Introduction.md#software) 
 
 + Quick Start
 
