@@ -1,15 +1,15 @@
-# Directory
+# Sidebar Files
 
-+ [Introduction](Introduction.md)
++ [Introduction](../../WisCore/Introduction.md)
 
-	- [Hardware](Introduction.md#hardware)
-	- [Software](Introduction.md#software) 
+	- [Hardware](../../WisCore/Introduction.md#hardware)
+	- [Software](../../Introduction.md#software) 
 
 + Quick Start
 
-	- [WisAvs](../../wiki/WisAvs) - Amazon Alexa
-	- [WisAp](../../wiki/WisAp) - Router/AP
-	- [WisGw](../../wiki/WisHgw) - IoT Gateway
+	- [WisAvs](./WisAvs) - Amazon Alexa
+	- [WisAp](./WisAp) - Router/AP
+	- [WisGw](./WisHgw) - IoT Gateway
 
 		* Programming guide
 
