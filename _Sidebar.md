@@ -1,6 +1,6 @@
 + [Home](./Home)
 
-	+ [WisAvs](./WisAvs) - Amazon Alexa
++ [WisAvs](./WisAvs) - Amazon Alexa
 
 	- [Burn Firmware](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)
 	- [Serial&Remote Console](https://github.com/RAKWireless/wiscore/wiki/Access-serial-console)
