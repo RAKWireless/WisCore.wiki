@@ -32,7 +32,7 @@ The steps below is how to enable Uart1 & Uart2, so if you want to enable them, f
 Edit .dts
 
 ```
-	vi WisCore-SDK/products/wisAvs(wisAp)/target/linux/ramips/dts/MT7628.dts
+	vi WisCore-SDK/products/wisCore(wisAp)/target/linux/ramips/dts/MT7628.dts
 ```
 
 add uart1 status
@@ -41,7 +41,7 @@ add uart1 status
 
 Then save file and re-compile the SDK(in "WisCore-SDK" directory):
 
-        ./build/envsetup.sh wisAvs(wisAp) hgw
+        ./build/envsetup.sh wisCore(wisAp) hgw
         make
 
 2. After compiled, you can get the firmware in "WisCore-SDK/out/target/bin/", then burn firmware, [How to burn firmware](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)
@@ -78,7 +78,7 @@ Finally, you can use Uart1
 2. Enable ".dts"
 
 ```
-	vi WisCore-SDK/products/wisAvs(wisAp)/target/linux/ramips/dts/MT7628.dts
+	vi WisCore-SDK/products/wisCore(wisAp)/target/linux/ramips/dts/MT7628.dts
 ```
 
 add uart2 status
@@ -87,7 +87,7 @@ add uart2 status
 
 Then save file and re-compile the SDK(in "WisCore-SDK" directory):
 
-        ./build/envsetup.sh wisAvs(wisAp) hgw
+        ./build/envsetup.sh wisCore(wisAp) hgw
         make
 
 3. After compiled, you can get the firmware in "WisCore-SDK/out/target/bin/", then burn firmware, [How to burn firmware](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)
