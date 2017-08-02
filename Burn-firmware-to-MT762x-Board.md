@@ -5,13 +5,7 @@
 * to use web UI - the way is recommended.
 * to use tftpd tool.
 
-## Overview
-
-![](https://github.com/RAKWireless/wiscore/raw/master/img/wiscore_overview.png)
-
-![](https://github.com/RAKWireless/wiscore/raw/master/img/wisap_overview.png)
-
-This guide provides step-by-step instructions for burn firmware to mt7628/88 board.
+**This guide provides step-by-step instructions for burn firmware to mt7628/88 board**
 
 ## Upgrade to use web UI
 
