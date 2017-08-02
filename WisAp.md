@@ -7,10 +7,9 @@ WisAp is as a router. It's based on openwrt,if you are the first compiler SDK yo
 
 ### Required Hardware	
 Before you get started, let's review what you'll need.<br>	
-1.WisAp development board -  Buy at Rakwireless -
-[wisapBoard](://www.aliexpress.com/store/product/WisAP-MT7628-open-source-hardware-routing-gateway-Openwrt-Arduino-intelligent-speech-recognition-module/2805180_32791851425.html?spm=2114.12010615.0.0.19224b5bsq3LC5)<br> 	
-3.Micro-USB power cable<br>
-4.Network Cable - Ethernet for download firmware to wiscore board and surf the ineternet<br>		
+1.WisAp development board -  Buy at Rakwireless - [wisapBoard](://www.aliexpress.com/store/product/WisAP-MT7628-open-source-hardware-routing-gateway-Openwrt-Arduino-intelligent-speech-recognition-module/2805180_32791851425.html?spm=2114.12010615.0.0.19224b5bsq3LC5)<br> 	
+2.Micro-USB power cable<br>
+3.Network Cable - Ethernet for download firmware to wiscore board and surf the ineternet<br>		
 ### Let's get start to compiler wisAp SDK
 The original WisAp SDK on a wisap board project required manual download and compile to run. To make the process faster and easier, we’ve included an compile install script with the project that will take care of all the heavy lifting. Not only does this reduce setup time to less than an hour on our wiscore board, it only requires developers to adjust three variables in a single install environment script - build/envsetup.sh .
 	
