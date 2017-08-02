@@ -18,13 +18,13 @@ To access serial drivers [CH340](http://www.driverscape.com/download/usb-serial-
 
 1. Install serial drivers CH340.
 
-2. Connect WisCore to your PC via USB, right-click "my computer" to choose "Management", then check "Device Manager" for COM port. Here my WisCore COM port is COM6.
+2. Connect WisProduct to your PC via USB, right-click "my computer" to choose "Management", then check "Device Manager" for COM port. Here my WisProduct COM port is COM6.
 
     <div class="text-center">
     <img src="https://github.com/RAKWireless/WisCore/blob/master/img/burn_set_putty_com.png?raw=true" width="50%" height="50%">
     </div>
 
-3. Select `Serial` under `Connection type`. In the `Serial line` field, enter the COM port for your WisCore. In the `Speed field`, type 57600.
+3. Select `Serial` under `Connection type`. In the `Serial line` field, enter the COM port for your WisProduct. In the `Speed field`, type 57600.
 
     <div class="text-center">
     <img src="https://github.com/RAKWireless/WisCore/blob/master/img/burn_set_putty_2.png?raw=true" width="50%" height="50%">

@@ -7,7 +7,9 @@
 
 ## Overview
 
-![](https://github.com/RAKWireless/wiscore/raw/master/img/overview.png)
+![](https://github.com/RAKWireless/wiscore/raw/master/img/wiscore_overview.png)
+
+![](https://github.com/RAKWireless/wiscore/raw/master/img/wisap_overview.png)
 
 This guide provides step-by-step instructions for burn firmware to mt7628/88 board.
 
@@ -25,9 +27,9 @@ This guide provides step-by-step instructions for burn firmware to mt7628/88 boa
 
 1. [download firmware](https://github.com/RAKWireless/wiscore/raw/master/release/)
 
-2. Power On. A few minutes later you will find the wireless "WisCore_Macaddr", then connect it;
+2. Power On. A few minutes later you will find the wireless "WisCore_xxxxxx" or "WisAP_xxxxxx", then connect it;
 
-	Such as "WisCore_EE000C"
+	Such as "WisCore_EE000C" or "WisAp_EE000C"
 
 3. After connected ,input ip address to enter LinkSmart website
 	
@@ -72,7 +74,7 @@ This guide provides step-by-step instructions for burn firmware to mt7628/88 boa
 ### Requirements
 
 1. **Module**: a mt7628/88 board 
-- [WisAp Board](https://www.aliexpress.com/store/group/WisAP/2805180_510602245.html?spm=2114.12010108.0.0.z5BZq3).
+- [WisAp Board](https://www.aliexpress.com/store/product/WisAP-MT7628-open-source-hardware-routing-gateway-Openwrt-Arduino-intelligent-speech-recognition-module/2805180_32791851425.html?spm=2114.12010612.0.0.5249afebZoWNAn).
 - [WisCore Board](https://www.aliexpress.com/store/product/WisCore-Open-Source-Hardware-Module-built-in-Amazon-Alexa-Voice-Service-function-Compatible-with-Raspberry-Pi/2805180_32811396241.html?spm=2114.12010612.0.0.2vhD38)
 2. **USB Cable line**: micro-usb cable for WisBoard power and debug.
 3. **Network cable**: internet connection with computer and mt7628/88 module.
@@ -90,11 +92,11 @@ Update firmware through tftp ,so you need connect your 'PC' and module with net-
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/inf_reg_pic4.png)
 
-3. Connect WisCore to your PC via USB and you need to install USB-COM driver if the PC remind you. Assume you already installed. you can check "Device Manager" for COM port. Here my WisCore COM port is COM6.
+3. Connect WisProduct to your PC via USB and you need to install USB-COM driver if the PC remind you. Assume you already installed. you can check "Device Manager" for COM port. Here my WisCore COM port is COM6.
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/burn_usbdriver.png)
 
-4. Open the Putty and select `Serial` under `Connection type`. In the `Serial line` field, enter the COM port for your WisCore . In the `Speed field`, type 57600.
+4. Open the Putty and select `Serial` under `Connection type`. In the `Serial line` field, enter the COM port for your WisProduct . In the `Speed field`, type 57600.
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/burn_set_putty_2.png)
 
@@ -107,10 +109,10 @@ interfaces(192.168.16.123) is your PC’s ip.
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/burn_set_tftp.png)
 
-7. Power on or type command `reboot` and press the `Enter` key to reboot WisCore, you will see the following message.
+7. Power on or type command `reboot` and press the `Enter` key to reboot WisProduct, you will see the following message.
 *  select  "2" to load firmware through tftp tool
 *  input "y" to enter burn mode
-*  press "Enter" ,The device ip is WisCore’s ip and server ip is your PC’s ip
+*  press "Enter" ,The device ip is WisProduct’s ip and server ip is your PC’s ip
 *  input "firmware name",the same to your firmware in /tftpd/
 *  Each step only input once 
 
@@ -125,4 +127,4 @@ interfaces(192.168.16.123) is your PC’s ip.
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/burn_log3.png)
 
-   * Finally wait some seconds you will see the wireless ssid “WisCore_ + mac address”
+   * Finally wait some seconds you will see the wireless ssid “WisProduct_xxxxxx”

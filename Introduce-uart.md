@@ -2,7 +2,12 @@
 
 ## Introduction
 
-There are 3 uarts, Uart0, Uart1, Uart2, and Uart0 & Uart1 is enabled by default, the steps below is how to enable Uart1 & Uart2, so if you want to enable them, follow next steps.
+There are 3 uarts, Uart0, Uart1, Uart2.
+
+WisCore: Uart0 & Uart1 is enabled by default, Uart0 just as debug port, Uart1 as
+a tunnel [transfer data](https://github.com/RAKWireless/wiscore/wiki/Transfer-Data-Between-Serial-And-Tcp)
+		
+WisAp: Uart0 is Enabled by default, and just as debug port
 
 Uart0: TX0,RX0 
 
@@ -18,6 +23,7 @@ Enabled by default, it's Debug Port, the Baudrate is 57600
 
 You can use it through setting jumpers in [Introduction](https://github.com/RAKWireless/WisCore/Introduction.md), or use it directly
 
+The steps below is how to enable Uart1 & Uart2, so if you want to enable them, follow next steps.
 
 ### Uart1 Information:
 
@@ -26,7 +32,7 @@ You can use it through setting jumpers in [Introduction](https://github.com/RAKW
 Edit .dts
 
 ```
-	vi WisCore-SDK/products/wisAvs/target/linux/ramips/dts/MT7628.dts
+	vi WisCore-SDK/products/wisAvs(wisAp)/target/linux/ramips/dts/MT7628.dts
 ```
 
 add uart1 status
@@ -35,7 +41,7 @@ add uart1 status
 
 Then save file and re-compile the SDK(in "WisCore-SDK" directory):
 
-        ./build/envsetup.sh wisAvs hgw
+        ./build/envsetup.sh wisAvs(wisAp) hgw
         make
 
 2. After compiled, you can get the firmware in "WisCore-SDK/out/target/bin/", then burn firmware, [How to burn firmware](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)
@@ -72,7 +78,7 @@ Finally, you can use Uart1
 2. Enable ".dts"
 
 ```
-	vi WisCore-SDK/products/wisAvs/target/linux/ramips/dts/MT7628.dts
+	vi WisCore-SDK/products/wisAvs(wisAp)/target/linux/ramips/dts/MT7628.dts
 ```
 
 add uart2 status
@@ -81,7 +87,7 @@ add uart2 status
 
 Then save file and re-compile the SDK(in "WisCore-SDK" directory):
 
-        ./build/envsetup.sh wisAvs hgw
+        ./build/envsetup.sh wisAvs(wisAp) hgw
         make
 
 3. After compiled, you can get the firmware in "WisCore-SDK/out/target/bin/", then burn firmware, [How to burn firmware](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)

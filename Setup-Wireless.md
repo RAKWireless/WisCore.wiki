@@ -2,9 +2,9 @@
 
 ## Introduction
 
-WisCore is set to "Access Point Mode" as default, and you have to connect it to an existing wireless network before enjoying the speech recognition with the Internet.
+WisProduct is set to "Access Point Mode" as default, and you have to connect it to an existing wireless network before enjoying the speech recognition with the Internet.
 
-when first power on the WisAvs module's wireless is "Access Point Mode",the blue LED blinks fast,and the ssid is "WisCore_ + macaddress",such as "WisCore_EE000C"
+when first power on the WisAvs module's wireless is "Access Point Mode",the blue LED blinks fast,and the ssid is "WisProduct_xxxxxx",such as "WisCore_EE000C"
 
 ## Three are two methods to setup wireless:
 - to setup Wi-Fi through app
@@ -17,7 +17,7 @@ when first power on the WisAvs module's wireless is "Access Point Mode",the blue
 IOS:Ios app store
 Android:[wiscore](https://www.pgyer.com/wiscore)
 
-2. Connect to the wireless “WisCore_mac address”
+2. Connect to the wireless “WisProduct_mac address”
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/app/wiscore_app0.png)
 
@@ -63,7 +63,7 @@ In this way, you first need access the serial console - [setup console](https://
 
 ### to setup Wi-Fi through Website	
 	
-1. Power on, when the blue LED blinks, it in AP mode, then connect wireless "WisCore_macaddr"
+1. Power on, when the blue LED blinks, it in AP mode, then connect wireless "WisProduct_macaddr"
 
 2. input url:http://192.168.230.1
 

@@ -1,11 +1,11 @@
 # Control Arduino Through Serial
 
-Here you can use C & python for program in wiscore, and control Arduino through Uart2 
+Here you can use C & python for program in WisProduct, and control Arduino through Uart2 
 
 **Note: uart0 used as debug,  uart1 has been used as tunnel which transfer data between uart1 and tcp**
 
 
-## Step 1 Enable Uart2 Of WisCore
+## Step 1 Enable Uart2 Of WisProduct
 
 By default Uart2 is disabled, you need enable it to control arduino - [How to enable Uart2](https://github.com/RAKWireless/wiscore/wiki/Introduce-uart)
 
@@ -18,11 +18,11 @@ By default Uart2 is disabled, you need enable it to control arduino - [How to en
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/arduino_ide.png)
 
 
-### 2.2 Connect arduino and wiscore
+### 2.2 Connect arduino and WisProduct
 
 **Connect Table:**
 
-| Arduino | WisCore Uart2 | Silkprint |
+| Arduino | WisProduct Uart2 | Silkprint |
 | :------: | :----: | :-----------: |
 | RX | UART_TXD2 | PWM2 |
 | TX | UART_RXD2 | PWM3 |
@@ -51,11 +51,11 @@ If not, [pls install drivers](https://www.arduino.cc/en/Guide/DriverInstallation
 
 ## Step 3 Applications
 
-Here I will control LED(D13) of arduino through wiscore with python.
+Here I will control LED(D13) of arduino through WisProduct with python.
 
-### Software through serial between Arduino and Wiscore
+### Software through serial between Arduino and WisProduct
 
-In this way, you should program both in Arduino & wiscore.
+In this way, you should program both in Arduino & WisProduct.
 
 #### Software for Arduino
 
@@ -98,7 +98,7 @@ In the Arduino IDE, there are some examples for you to reference
 
 "File" ---> "Examples" --->
 
-#### Software for wiscore
+#### Software for WisProduct
 
 vi Arduino_led_serial_test.py 
 

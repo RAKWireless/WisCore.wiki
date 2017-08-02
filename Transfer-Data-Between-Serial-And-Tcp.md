@@ -4,7 +4,7 @@
 
 ### Http Command Introduction
 
-The uart baudrate is 115200, and tcp port is 5005 by default,but you can change them through http command,
+This function is used Uart1, and the uart1 baudrate is 115200, and tcp port is 5005 by default,but you can change them through http command,
 in Access Point mode, ip address: 192.168.230.1
 
 * **Open Tunnel**
