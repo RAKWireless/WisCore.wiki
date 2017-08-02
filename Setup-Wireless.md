@@ -4,7 +4,7 @@
 
 WisProduct is set to "Access Point Mode" as default, and you have to connect it to an existing wireless network before enjoying the speech recognition with the Internet.
 
-when first power on the WisAvs module's wireless is "Access Point Mode",the blue LED blinks fast,and the ssid is "WisProduct_xxxxxx",such as "WisCore_EE000C"
+when first power on the WisAvs module's wireless is "Access Point Mode",the blue LED blinks fast,and the ssid is "WisProduct_xxxxxx",such as "WisCore_EE000C" or "WisAp_EE000C"
 
 ## Three are two methods to setup wireless:
 - to setup Wi-Fi through app
