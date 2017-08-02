@@ -16,7 +16,7 @@ This guide provides step-by-step instructions for burn firmware to mt7628/88 boa
 ### Requirements
 
 1. **Module**: a mt7628/88 board 
-- [WisAp Board](https://www.aliexpress.com/store/group/WisAP/2805180_510602245.html?spm=2114.12010108.0.0.z5BZq3).
+- [WisAp Board](https://www.aliexpress.com/store/product/WisAP-MT7628-open-source-hardware-routing-gateway-Openwrt-Arduino-intelligent-speech-recognition-module/2805180_32791851425.html?spm=2114.12010612.0.0.5249afebZoWNAn).
 - [WisCore Board](https://www.aliexpress.com/store/product/WisCore-Open-Source-Hardware-Module-built-in-Amazon-Alexa-Voice-Service-function-Compatible-with-Raspberry-Pi/2805180_32811396241.html?spm=2114.12010612.0.0.2vhD38)
 2. **pwer adapter**: 5-12v you can powerd on with adapter or micr-usb cable.
 
