@@ -48,7 +48,7 @@ copy the firmware to windows - [To download the latest firmware](https://github.
 
 ### Application Introduction
 
-[How to sign in Alexa](https://github.com/RAKWireless/wiscore/wiki/Login-Alexa-Through-App)<br> 
+Here you can use alexa function, so if you want to sign in Alexa click - [How to sign in Alexa](https://github.com/RAKWireless/wiscore/wiki/Login-Alexa-Through-App)<br> 
 
 #### Step 7: button introduction
 
