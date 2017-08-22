@@ -4,6 +4,27 @@ Here you can use C & python for program in WisProduct, and control Arduino throu
 
 **Note: uart0 used as debug,  uart1 has been used as tunnel which transfer data between uart1 and tcp**
 
+If you want to use python for program, you need config it, but it will take up a lot of memory
+
+In the WisCore-SDK:
+
+	$ cd wiswrt/15.05-rak-rc2
+
+	$ make menuconfig
+
+	* Select the options as below:
+	
+		Languages  --->
+			Python  --->
+				<*> python
+				<*> python-pyserial
+				<*> python-pip
+
+	* Save and exit
+
+	$ cd ../../
+
+	$ make
 
 ## Step 1 Enable Uart2 Of WisProduct
 
