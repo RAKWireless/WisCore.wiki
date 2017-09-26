@@ -4,14 +4,14 @@
 
 <a href="#web-burn">to use web UI</a> - the way is recommended
 
+
 to use <a href="#tftp-burn">tftpd</a> tool
 
 **This guide provides step-by-step instructions for burn firmware to mt7628/88 board**
 
 ## Upgrade to use web UI
 
-<div id="web-burn">web</div>
-
+<a name="web-burn"></a>
 ### Requirements
 
 1. **Module**: a mt7628/88 board 
@@ -66,7 +66,7 @@ to use <a href="#tftp-burn">tftpd</a> tool
 
 ## Upgrade to use Tftpd Tool
 
-<div id="tftp-burn">tftp</div>
+<a name="tftp-burn"></a>
 
 ### Requirements
 
