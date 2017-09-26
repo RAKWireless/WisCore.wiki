@@ -7,10 +7,10 @@ WisProduct is set to "Access Point Mode" as default, and you have to connect it 
 when first power on the WisAvs module's wireless is "Access Point Mode",the blue LED blinks fast,and the ssid is "WisProduct_xxxxxx",such as "WisCore_EE000C" or "WisAp_EE000C"
 
 ## Three are two methods to setup wireless:
-- to setup Wi-Fi through app
-- to setup Wi-Fi through command line
-- to setup Wi-Fi through website
-
+- to setup Wi-Fi through <a href="#app">app</a>
+- to setup Wi-Fi through <a href="#cmd">command line</a>
+- to setup Wi-Fi through <a href="#web">website</a>
+<a name="app"></a>
 ### to setup Wi-Fi through App
 
 1. Download APP:
@@ -32,7 +32,7 @@ Android:[wiscore](https://www.pgyer.com/wiscore)
 
 5. Click “LET’S GO!”, it will skip main page ,then the module will be "station mode"
 
-
+<a name="cmd"></a>
 ### to setup Wi-Fi through CommandLine
 
 In this way, you first need access the serial console - [setup console](https://github.com/RAKWireless/wiscore/wiki/Access-serial-console), in the terminal, you can use commands to setup Wi-Fi params to connect a router.
@@ -60,7 +60,7 @@ In this way, you first need access the serial console - [setup console](https://
     or
 	reboot
     ```
-
+<a name="web"></a>
 ### to setup Wi-Fi through Website	
 	
 1. Power on, when the blue LED blinks, it in AP mode, then connect wireless "WisProduct_macaddr"
