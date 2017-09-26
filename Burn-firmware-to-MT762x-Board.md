@@ -8,7 +8,9 @@
 **This guide provides step-by-step instructions for burn firmware to mt7628/88 board**
 
 ## Upgrade to use web UI
+
 <div id="jtw"></div>
+
 ### Requirements
 
 1. **Module**: a mt7628/88 board 
@@ -64,7 +66,9 @@
 
 
 ## Upgrade to use Tftpd Tool
+
 <div id="jtt"></div>
+
 ### Requirements
 
 1. **Module**: a mt7628/88 board 
