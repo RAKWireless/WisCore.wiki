@@ -10,7 +10,7 @@ to use <a href="#tftp-burn">tftpd</a> tool
 
 ## Upgrade to use web UI
 
-<div id="web-burn"></div>
+<div id="web-burn">web</div>
 
 ### Requirements
 
@@ -66,7 +66,7 @@ to use <a href="#tftp-burn">tftpd</a> tool
 
 ## Upgrade to use Tftpd Tool
 
-<div id="tftp-burn"></div>
+<div id="tftp-burn">tftp</div>
 
 ### Requirements
 
