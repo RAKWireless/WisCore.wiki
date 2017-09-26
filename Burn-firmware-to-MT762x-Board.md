@@ -4,7 +4,7 @@
 
 <a href="#jtw">to use web UI</a> - the way is recommended
 
-<a href="#jtt">to use tftpd tool</a>
+to use <a href="#jtt">tftpd</a> tool
 
 **This guide provides step-by-step instructions for burn firmware to mt7628/88 board**
 
