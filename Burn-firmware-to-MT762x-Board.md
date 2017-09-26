@@ -20,7 +20,6 @@ to use <a href="#tftp-burn">tftpd</a> tool
 2. **pwer adapter**: 5-12v you can powerd on with adapter or micr-usb cable.
 
 ### Let's get started to burn firmware 
-<br>
 
 1. [download firmware](https://github.com/RAKWireless/wiscore/raw/master/release/)
 
@@ -63,8 +62,7 @@ to use <a href="#tftp-burn">tftpd</a> tool
 	![](https://github.com/RAKWireless/wiscore/raw/master/img/ota_web_upgrade6.png)
 	
 
-4. Finally some minutes later, the module will restart at "Apoint mode", and you can see the blue led flash 3 - 4 times a minute<br>
-
+4. Finally some minutes later, the module will restart at "Apoint mode", and you can see the blue led flash 3 - 4 times a minute
 
 ## Upgrade to use Tftpd Tool
 
