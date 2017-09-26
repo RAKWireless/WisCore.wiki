@@ -2,15 +2,15 @@
 
 ## There are two methods to burn firmware
 
-<a href="#jtw">to use web UI</a> - the way is recommended
+<a href="#web-burn">to use web UI</a> - the way is recommended
 
-to use <a href="#jtt">tftpd</a> tool
+to use <a href="#tftp-burn">tftpd</a> tool
 
 **This guide provides step-by-step instructions for burn firmware to mt7628/88 board**
 
 ## Upgrade to use web UI
 
-<div id="jtw"></div>
+<div id="web-burn"></div>
 
 ### Requirements
 
@@ -68,7 +68,7 @@ to use <a href="#jtt">tftpd</a> tool
 
 ## Upgrade to use Tftpd Tool
 
-<div id="jtt"></div>
+<div id="tftp-burn"></div>
 
 ### Requirements
 
