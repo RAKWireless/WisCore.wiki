@@ -1,8 +1,8 @@
 
 **You can control module**
-+ Through Serail Console
-+ Through Telnet
-+ Through SSH2
++ Through <a href="#serail">Serail Console</a>
++ Through <a href="#telnet">Telnet</a>
++ Through <a href="#ssh2">SSH2</a>
 
 **Notice:The Telnet and SSH2 can only use one**
 
@@ -13,8 +13,8 @@ If you don't set password, you can just use Telnet
 
 To access serial console on Windows - [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) is recommended.
 To access serial drivers [CH340](http://www.driverscape.com/download/usb-serial-ch340)
-
-### Through Seril Console
+<a name=“serail”></a>
+### Through Serial Console
 
 1. Install serial drivers CH340.
 
@@ -35,7 +35,7 @@ To access serial drivers [CH340](http://www.driverscape.com/download/usb-serial-
     <div class="text-center">
     <img src="https://github.com/RAKWireless/WisCore/blob/master/img/putty_display_console.png?raw=true" width="50%" height="50%">
     </div>
-
+<a name=“telnet”></a>
 ### Through Telnet
 
 1. Select Telnet, and input ip address,"192.168.230.1"
@@ -49,7 +49,7 @@ To access serial drivers [CH340](http://www.driverscape.com/download/usb-serial-
 	<div class="text-center">
 	<img src="https://github.com/RAKWireless/WisCore/blob/master/img/remote_console_telnet2.png?raw=true" width="50%" height="50%">
 	</div>
-
+<a name=“ssh2”></a>
 ### Through SSH2
 
 1. Use LinkSmart website set password,user name is "root"
