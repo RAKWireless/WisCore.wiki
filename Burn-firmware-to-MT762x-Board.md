@@ -2,16 +2,13 @@
 
 ## There are two methods to burn firmware
 
-<a href="#web-burn">to use web UI</a> - the way is recommended
-
-
-to use <a href="#tftp-burn">tftpd</a> tool
+* <a href="#web-burn">to use web UI</a> - the way is recommended
+* <a href="#tftp-burn">to use tftpd</a> tool
 
 **This guide provides step-by-step instructions for burn firmware to mt7628/88 board**
 
-## Upgrade to use web UI
+## Upgrade to use web UI <a name="web-burn"></a>
 
-<a name="web-burn"></a>
 ### Requirements
 
 1. **Module**: a mt7628/88 board 
@@ -64,9 +61,7 @@ to use <a href="#tftp-burn">tftpd</a> tool
 
 4. Finally some minutes later, the module will restart at "Apoint mode", and you can see the blue led flash 3 - 4 times a minute
 
-## Upgrade to use Tftpd Tool
-
-<a name="tftp-burn"></a>
+## Upgrade to use Tftpd Tool <a name="tftp-burn"></a>
 
 ### Requirements
 
