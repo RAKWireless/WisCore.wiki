@@ -60,8 +60,8 @@
 	
 
 4. Finally some minutes later, the module will restart at "Apoint mode", and you can see the blue led flash 3 - 4 times a minute
-
-## Upgrade to use Tftpd Tool <a name="tftp-burn"></a>
+<a name="tftp-burn"></a>
+## Upgrade to use Tftpd Tool 
 
 ### Requirements
 
