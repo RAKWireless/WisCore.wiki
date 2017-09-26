@@ -2,7 +2,7 @@
 
 ## There are two methods to burn firmware
 
-* <a href="#jtw">to use web UI</a> - the way is recommended
+<a href="#jtw">to use web UI</a> - the way is recommended
 
 <a href="#jtt">to use tftpd tool</a>
 
