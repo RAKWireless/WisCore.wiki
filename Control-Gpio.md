@@ -1,8 +1,8 @@
 # Here to Control Gpio
 
-* to use shell command
-* to use Api
-
+* to use <a href="#cmd">shell command</a>
+* to use <a href="#api">Api</a>
+<a name="cmd"></a>
 ## To Use Shell Command
 <br>
 
@@ -67,7 +67,7 @@ high:to set gpio "output mode", and value=1
 	echo 38 > unexport
 	
 <br>
-
+<a name="api"></a>
 ## To Use Api
 
 Use I/O opration to control gpio,and we have provided the api - to use [RKGpioApi.c](https://github.com/RAKWireless/wiscore-SDK/raw/master/products/WisAvs/application/rakavs/common/src)
