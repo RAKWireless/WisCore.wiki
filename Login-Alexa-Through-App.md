@@ -34,7 +34,7 @@ The function is to sign in Amazon’s Alexa Service .So you need configure WisCo
 
 ### Step 2-2 Sign in Alexa
 
-<a name="sign"></a>
+<a name="alexasign"></a>
 
 Here you can log in Alexa,click “Amazon Alexa” 
    
