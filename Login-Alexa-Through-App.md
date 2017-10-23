@@ -49,3 +49,4 @@ Here you can log in Alexa,click “Amazon Alexa”
    “Sign in” and then wait a few seconds, you will log in Alexa. Finally you can communicate with Alexa as follows
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/app/wiscore_app22.png)
+<div name="alexasign"></div>
