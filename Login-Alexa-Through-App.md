@@ -13,7 +13,7 @@ Here is how to login Alexa Voice Service for wiscore
 The function is to sign in Amazon’s Alexa Service .So you need configure WisCore to Station Mode
 
 + Station Mode: the WisCore Board as client, you should connect it to a router
-<a name="sign-alexa" id="sign-alexa"></a>
+
 ### Step 2-1 Change WisCore To Station Mode
 
 1. Power on, wait some times, then you will see the led quick flash and search wireless id “WisCore_mac address”, this is ap mode.
