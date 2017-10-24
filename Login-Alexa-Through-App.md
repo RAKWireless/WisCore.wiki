@@ -35,7 +35,7 @@ The function is to sign in Amazon’s Alexa Service .So you need configure WisCo
 
 ### Step 2-2 Sign in Alexa
 
-<a name="sign-alexa" id="sign-alexa"></a>
+
 
 Here you can log in Alexa,click “Amazon Alexa” 
    
@@ -50,3 +50,5 @@ Here you can log in Alexa,click “Amazon Alexa”
    “Sign in” and then wait a few seconds, you will log in Alexa. Finally you can communicate with Alexa as follows
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/app/wiscore_app22.png)
+
+<a name="sign-alexa" id="sign-alexa"></a>
