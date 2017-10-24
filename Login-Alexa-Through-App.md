@@ -2,14 +2,7 @@
 
 Here is how to login Alexa Voice Service for wiscore
 
-<a href="#getapp">Get wiscore app</a>
-Sign in Alexa
-    Setup wifi
-    <a href="#signin">Sign in Alexa</a>
-
 ## Step 1: Get WisCore App
-
-<div id="getapp"></div>
 
 1. Android:[wiscore](https://www.pgyer.com/wiscore)
 2. IOS: IOS App Store
@@ -41,8 +34,6 @@ The function is to sign in Amazon’s Alexa Service .So you need configure WisCo
 5. click “LET’S GO!”, it will skip main page, this is setup through APP, if you want to through other methods please [Setup-Wireless](https://github.com/RAKWireless/WisCore/wiki/Setup-Wireless).
 
 ### Step 2-2 Sign in Alexa
-
-<div id="signin"></div>
 
 Here you can log in Alexa,click “Amazon Alexa” 
    
