@@ -33,8 +33,6 @@ The function is to sign in Amazon’s Alexa Service .So you need configure WisCo
 
 5. click “LET’S GO!”, it will skip main page, this is setup through APP, if you want to through other methods please [Setup-Wireless](https://github.com/RAKWireless/WisCore/wiki/Setup-Wireless).
 
-<a name="alexasign" id="alexasign"></a>
-
 ### Step 2-2 Sign in Alexa
 
 Here you can log in Alexa,click “Amazon Alexa” 
