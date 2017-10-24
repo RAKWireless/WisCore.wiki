@@ -9,6 +9,7 @@ Here is how to login Alexa Voice Service for wiscore
 
 ## Step 2: Sign in Alexa Voice Service
 **Note: wiscore app just recognize "WisCore_xxxxxx" and "WisAp_xxxxxx"**
+
 The function is to sign in Amazon’s Alexa Service .So you need configure WisCore to Station Mode
 
 + Station Mode: the WisCore Board as client, you should connect it to a router
