@@ -35,7 +35,7 @@ The function is to sign in Amazon’s Alexa Service .So you need configure WisCo
 
 ### Step 2-2 Sign in Alexa
 
-<div name="sign-alexa" id="sign-alexa"></div>
+<a name="sign-alexa" id="sign-alexa"></a>
 
 Here you can log in Alexa,click “Amazon Alexa” 
    
