@@ -2,10 +2,10 @@
 
 Here is how to login Alexa Voice Service for wiscore
 
-+ <a href="#getapp">Get wiscore app</a>
-+ Sign in Alexa
-    - Setup wifi
-    - <a href="#signin">Sign in Alexa</a>
+<a href="#getapp">Get wiscore app</a>
+Sign in Alexa
+    Setup wifi
+    <a href="#signin">Sign in Alexa</a>
 
 ## Step 1: Get WisCore App
 
