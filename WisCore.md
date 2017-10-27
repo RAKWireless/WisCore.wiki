@@ -28,6 +28,9 @@ Before you run make, you need to set compile environment for the products you us
     ./build/envsetup.sh wisCore hgw
 
 #### Step 3: Run Make to compile
+**Note: if you want to use alexa, you need fill in the "User ID" and "License"
+provided by Rakwireless in products/wisCore/application/wisapps-2.2/alexa_demo/src/plugin_alexa.h (line 28,29)**
+
 You are now ready to run make command to compile. This will install all dependencies, including to compile openwrt and related application
 
 To run the make, open terminal and navigate to the folder where the project was cloned. Then run the following command in the SDK directory:
