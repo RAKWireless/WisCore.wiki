@@ -29,7 +29,7 @@ Before you run make, you need to set compile environment for the products you us
 
 #### Step 3: Run Make to compile
 **Note: if you don't use "wiscore" board and you want to use alexa, you need fill in the "LicenseID"
-provided by Rakwireless in your board "/etc/wiskeyinfo"*
+provided by Rakwireless in your board "/etc/wiskeyinfo"**
 
 	serial_num #=xxxxxxxxxxxxx
 
