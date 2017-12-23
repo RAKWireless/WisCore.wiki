@@ -34,7 +34,7 @@ Steps:
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/app/wiscore_app_con_net.jpg)
 
-5. If configure Success, you can click “Let's go!”, it will skip to the main page, and you will find the device. This is setup through APP, if you want to through other methods please [Setup-Wireless](https://github.com/RAKWireless/WisCore/wiki/Setup-Wireless).
+5. If configure Success, you can click “Let's go!”, it will skip to the main page, and you will find the device.
 
 ![](https://github.com/RAKWireless/wiscore/raw/master/img/app/wiscore_app_con_ok.jpg)
 
