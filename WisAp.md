@@ -43,9 +43,8 @@ copy the firmware to windows - [To download the latest firmware](https://github.
 
     cp ~/Desktop/WisCore-SDK/out/target/bin/firmware /windows/
     
-[How to burn firmware to WisCore Board](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)<br> 
+[How to burn firmware to Board](https://github.com/RAKWireless/wiscore/wiki/Burn-firmware-to-MT762x-Board)<br>
 
 Finally, you can use it as a router, but if you want to use it as "station mode", please [setup wifi](https://github.com/RAKWireless/wiscore/wiki/Setup-Wireless)
 
-* Button1: on Mother Board , press it about 5 seconds, it will recover from "ap" mode to "sta" mode
-
+* Button1: on Mother Board , single click, it will recover from "ap" mode to "sta" mode, press it about 5 seconds, the device will recovery factory.
