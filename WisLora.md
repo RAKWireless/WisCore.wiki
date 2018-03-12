@@ -10,7 +10,7 @@ Here the RAK831 is Lora Gateway
 
 ## Connect RAK831 To WisAp
 
-	RAK831 		   WisAp
+	RAK831 		WisAp
 	  
 	  5V    <===>    5V
 	  
@@ -74,13 +74,13 @@ Finally compiled generated files firmware in the folder out/target/bin
 <div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/ThingsC_reg1.png" /> </div>
 
 * Fill in, "Gateway EUI" is unique and must consist of exactly 8 bytes hexadecimal, and choose "Frequency Plan", here use 868MHz
-<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/ThingsC_reg1.png" /> </div>
+<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/ThingsC_reg2.png" /> </div>
 
 * Click "Register Gateway"
-<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/ThingsC_reg1.png" /> </div>
+<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/ThingsC_reg3.png" /> </div>
 
 * Finally you will see the gateway overview, and Status is not connected
-<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/ThingsC_reg1.png" /> </div>
+<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/ThingsC_reg4.png" /> </div>
 
 2. Connect RAK831 to WisAp
 
