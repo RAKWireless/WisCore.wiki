@@ -10,7 +10,7 @@ Here the RAK831 is Lora Gateway
 
 ## Connect RAK831 To WisAp
 
-	RAK831 			WisAp
+	RAK831 		   WisAp
 	  
 	  5V    <===>    5V
 	  
@@ -32,7 +32,7 @@ Here the RAK831 is Lora Gateway
 Before you get started, let's review what you'll need.<br>	
 1. WisAp development board -  Buy at Rakwireless - [wisapBoard](https://www.aliexpress.com/store/product/WisAP-MT7628-open-source-hardware-routing-gateway-Openwrt-Arduino-intelligent-speech-recognition-module/2805180_32791851425.html?spm=2114.12010615.0.0.19224b5bsq3LC5)<br> 	
 2. Micro-USB power cable<br>
-3. [LoraGW-RAK831](https://www.aliexpress.com/store/product/RAK831-LoRa-LoRaWAN-Gateway-Module-433-868-915MHz-base-on-SX1301-Wireless-Spread-Spectrum-Transmission-range/2805180_32832894046.html?spm=2114.12010615.0.0.52c53549b1zqQa)<br> 	
+3. Lora Gateway - [RAK831](https://www.aliexpress.com/store/product/RAK831-LoRa-LoRaWAN-Gateway-Module-433-868-915MHz-base-on-SX1301-Wireless-Spread-Spectrum-Transmission-range/2805180_32832894046.html?spm=2114.12010615.0.0.52c53549b1zqQa)<br> 	
 
 ## Compile SDK
 
@@ -69,12 +69,16 @@ Finally compiled generated files firmware in the folder out/target/bin
 
 * Click "GATEWAYS"
 <div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/ThingsC_home.png" /> </div>
+
 * Click "register gateway"
 <div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/ThingsC_reg1.png" /> </div>
+
 * Fill in, "Gateway EUI" is unique and must consist of exactly 8 bytes hexadecimal, and choose "Frequency Plan", here use 868MHz
 <div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/ThingsC_reg1.png" /> </div>
+
 * Click "Register Gateway"
 <div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/ThingsC_reg1.png" /> </div>
+
 * Finally you will see the gateway overview, and Status is not connected
 <div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/ThingsC_reg1.png" /> </div>
 
@@ -112,6 +116,3 @@ here service is "router.as1.thethings.network", port is "1700"
 
 then you can see the Status is connected in the gateway overview
 <div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/ThingsC_con.png" /> </div>
-
-
-
