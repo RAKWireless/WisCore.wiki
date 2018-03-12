@@ -68,19 +68,19 @@ Finally compiled generated files firmware in the folder out/target/bin
 1. Register an account in [The Things Network Control](https://console.thethingsnetwork.org), then login and register gateway
 
 * Click "GATEWAYS"
-<div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/ThingsC_home.png" /> </div>
+<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/ThingsC_home.png" /> </div>
 
 * Click "register gateway"
-<div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/ThingsC_reg1.png" /> </div>
+<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/ThingsC_reg1.png" /> </div>
 
 * Fill in, "Gateway EUI" is unique and must consist of exactly 8 bytes hexadecimal, and choose "Frequency Plan", here use 868MHz
-<div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/ThingsC_reg1.png" /> </div>
+<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/ThingsC_reg1.png" /> </div>
 
 * Click "Register Gateway"
-<div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/ThingsC_reg1.png" /> </div>
+<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/ThingsC_reg1.png" /> </div>
 
 * Finally you will see the gateway overview, and Status is not connected
-<div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/ThingsC_reg1.png" /> </div>
+<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/ThingsC_reg1.png" /> </div>
 
 2. Connect RAK831 to WisAp
 
@@ -91,7 +91,7 @@ Finally compiled generated files firmware in the folder out/target/bin
 	/usr/bin/lora/test_loragw_reg
 
 It will display:
-<div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/RAK831_WisAp_Spi.png" /> </div>
+<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/RAK831_WisAp_Spi.png" /> </div>
 
 if failed, you need check the connnection, or you can restart lora gateway
 
@@ -104,15 +104,15 @@ here service is "router.as1.thethings.network", port is "1700"
 
 	vi /usr/bin/packet_forwarder/local_conf.json
 
-<div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/wislora_local.png" /> </div>
+<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/wislora_local.png" /> </div>
 
 	vi /usr/bin/packet_forwarder/global_conf.json
 
-<div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/wislora_global.png" /> </div>
+<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/wislora_global.png" /> </div>
 	
 6. Start Lora Gateway
 
 	/usr/bin/packet_forwarder/lora_pkt_fwd
 
 then you can see the Status is connected in the gateway overview
-<div align=center> <img src="https://github.com/RAKWireless/wiscore/raw/master/img/ThingsC_con.png" /> </div>
+<div align=center> <img src="https://github.com/RAKWireless/wiscore/blob/master/img/ThingsC_con.png" /> </div>
